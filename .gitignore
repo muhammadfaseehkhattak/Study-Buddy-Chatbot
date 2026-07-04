@@ -1,0 +1,23 @@
+# Byte-compiled / Python optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+tempCodeRunnerFile.py
+
+# Environment Variable Files (Crucial Security)
+.env
+.env.local
+
+# Databases (If your bot uses a local DB file)
+*.db
+*.sqlite3
+
+# Visual Studio Project Caches
+.vs/
+*.user
+*.suo
+bin/
+obj/
+
+# Streamlit caches, secrets, & credentials
+.streamlit/
